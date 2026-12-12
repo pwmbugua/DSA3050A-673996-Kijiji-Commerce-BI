@@ -1,0 +1,12 @@
+*.pbix.bak
+~$*
+*.tmp
+.pbi/
+localSettings.json
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.env
+*secret*
+*token*
+*password*
